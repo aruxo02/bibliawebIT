@@ -61,10 +61,8 @@ con la app en italiano: ver `tienda/`.
 
 La app se llama **Sacra Bibbia**. El texto es la Biblia de Antonio Martini (de dominio
 público), no la *Bibbia di Gerusalemme* de EDB, que tiene derechos: la web y la ficha no usan
-ese título ni «Gerusalemme». Solo el identificador del paquete
-(`com.lopezotero.bibbiadigerusalemme`) lo lleva, y se ve en la dirección de la ficha de Google
-Play; si se quiere otro, hay que cambiarlo antes de subir el primer .aab, porque después ya no
-se puede.
+ese título ni «Gerusalemme». En las tiendas el nombre es «Sacra Bibbia (paralleli)» y el paquete,
+`com.lopezotero.sacrabibbia` (después de subir el primer .aab ya no se puede cambiar).
 
 ## Cuando la app esté publicada
 
