@@ -54,8 +54,8 @@ Orden: `01-inicio`, `02-biblia` (Juan 1), `03-versiculo` (Jn 1,14 con sus parale
 `09-utilidades`. Las de Google Play se hicieron con 432 de ancho (×2,5) para que «Impostazioni»
 quepa en la barra de abajo.
 
-Falta el vídeo del servicio en primer plano (campana del silencio) que pide Google Play, grabado
-con la app en italiano: ver `tienda/`.
+El vídeo del servicio en primer plano (campana del silencio) que pide Google Play es el de la app
+española: https://youtu.be/5KWp5mwoVsg (ver `tienda/`).
 
 ## El nombre
 
